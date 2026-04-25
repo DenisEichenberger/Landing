@@ -1,0 +1,33 @@
+/* ─── THREE.JS CANVAS ─── */
+.three-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Variante hero */
+.three-canvas--hero {
+    right: 0;
+    left: auto;
+    width: 44%;
+}
+
+/* Variante fondo */
+.three-canvas--bg {
+    width: 100%;
+    height: 100%;
+}
+
+/*ORIGINAL*/
+/* 3D Canvas on hero right side */
+/*
+#three-canvas {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 44%;
+    z-index: 1;
+    pointer-events: none;
+}*/

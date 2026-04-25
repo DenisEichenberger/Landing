@@ -1,0 +1,46 @@
+/* =========================
+   BASE
+========================= */
+@import url('./base/reset.css');
+@import url('./base/variables.css');
+@import url('./base/typography.css');
+@import url('./base/global.css');
+
+/* =========================
+   LAYOUT
+========================= */
+@import url('./layout/topbar.css');
+@import url('./layout/navbar.css');
+@import url('./layout/header.css');
+@import url('./layout/footer.css');
+@import url('./layout/grid.css');
+
+/* =========================
+   COMPONENTS
+========================= */
+@import url('./components/three.css');
+@import url('./components/back-to-top.css');
+@import url('./components/promo-strip-banner.css');
+@import url('./components/product-card.css');
+@import url('./components/buttons.css');
+@import url('./components/badges.css');
+@import url('./components/brand.css');
+
+/* =========================
+   SECTIONS
+========================= */
+@import url('./sections/hero.css');
+@import url('./sections/banner-promo.css');
+@import url('./sections/categories.css');
+@import url('./sections/catalogo.css');
+@import url('./sections/promo-strip.css');
+@import url('./sections/stats.css');
+@import url('./sections/sta-banner.css');
+@import url('./sections/whyus.css');
+@import url('./sections/map-section.css');
+@import url('./sections/contacto.css');
+
+/* =========================
+   RESPONSIVE
+========================= */
+@import url('./base/responsive.css');

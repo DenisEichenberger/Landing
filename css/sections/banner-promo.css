@@ -1,0 +1,46 @@
+/* ─── BANNER PROMO ─── */
+.promo-banner {
+    background: linear-gradient(135deg, #222 60%, #1a1500 100%);
+    border: 2px solid var(--yellow);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.promo-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(255, 210, 0, .04) 60px, rgba(255, 210, 0, .04) 62px);
+}
+
+.promo-tag {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    background: var(--yellow);
+    color: var(--black);
+    display: inline-block;
+    padding: 4px 18px;
+    margin-bottom: 10px;
+}
+
+.promo-big {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1;
+    color: var(--white);
+}
+
+.promo-big span {
+    color: var(--yellow);
+}
+
+.promo-icon {
+    font-size: 7rem;
+    opacity: .12;
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--yellow);
+}

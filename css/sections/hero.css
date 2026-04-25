@@ -1,0 +1,102 @@
+/* ─── HERO ─── */
+.hero {
+    min-height: 92vh;
+    background: var(--black);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero-bg-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+        repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255, 210, 0, .03) 40px, rgba(255, 210, 0, .03) 41px),
+        repeating-linear-gradient(-45deg, transparent, transparent 40px, rgba(255, 210, 0, .03) 40px, rgba(255, 210, 0, .03) 41px);
+    pointer-events: none;
+}
+
+.hero-yellow-block {
+    position: absolute;
+    right: -60px;
+    top: 0;
+    bottom: 0;
+    width: 44%;
+    background: var(--yellow);
+    clip-path: polygon(12% 0, 100% 0, 100% 100%, 0% 100%);
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-eyebrow {
+    font-family: var(--font-cond);
+    font-size: .9rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    color: var(--yellow);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    line-height: .95;
+    color: var(--white);
+    text-transform: uppercase;
+}
+
+.hero-title span {
+    color: var(--yellow);
+}
+
+.hero-desc {
+    font-size: 1.1rem;
+    color: #bbb;
+    max-width: 480px;
+    margin: 20px 0 32px;
+    line-height: 1.6;
+}
+
+.hero-desc span {
+    color: var(--yellow);
+}
+
+
+/* =========================
+   HERO RESPONSIVE
+========================= */
+
+@media (max-width: 990px) {
+  #three-canvas {
+    width: 100%;
+    opacity: 0.25;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    text-align: center;
+    padding-top: 120px;
+    padding-bottom: 80px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+}

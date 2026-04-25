@@ -1,0 +1,134 @@
+/* ─── CATEGORIES ─── */
+.categories-section {
+    background: var(--black);
+    padding: 90px 0;
+}
+
+.cat-card {
+    background: var(--dark2);
+    border-radius: 12px;
+    padding: 36px 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, .06);
+    transition: all .3s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.cat-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--yellow);
+    transform: scaleX(0);
+    transition: transform .3s;
+}
+
+.cat-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255, 210, 0, .3);
+}
+
+.cat-card:hover::after {
+    transform: scaleX(1);
+}
+
+.cat-icon {
+    font-size: 3rem;
+    color: var(--yellow);
+    margin-bottom: 14px;
+    display: block;
+}
+
+.cat-name {
+    font-family: var(--font-cond);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--white);
+}
+
+.cat-count {
+    font-size: .8rem;
+    color: #777;
+    margin-top: 4px;
+}
+/* =========================
+   CATEGORIES RESPONSIVE
+========================= */
+
+/* TABLET */
+@media (max-width: 992px) {
+
+  .categories-section {
+    padding: 70px 0;
+  }
+
+  .cat-card {
+    padding: 28px 18px;
+  }
+
+  .cat-icon {
+    font-size: 2.5rem;
+  }
+
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .categories-section {
+    padding: 60px 0;
+  }
+
+  .cat-card {
+    padding: 24px 15px;
+  }
+
+  .cat-icon {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+  }
+
+  .cat-name {
+    font-size: .9rem;
+  }
+
+  .cat-count {
+    font-size: .75rem;
+  }
+    .cat-card:hover {
+    transform: none;
+  }
+
+}
+
+
+/* SMALL MOBILE */
+@media (max-width: 576px) {
+
+  .categories-section {
+    padding: 50px 0;
+  }
+
+  .cat-card {
+    padding: 20px 12px;
+    border-radius: 10px;
+  }
+
+  .cat-icon {
+    font-size: 2rem;
+  }
+
+  .cat-name {
+    font-size: .85rem;
+    letter-spacing: .04em;
+  }
+
+}

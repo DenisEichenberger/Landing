@@ -1,0 +1,179 @@
+/* ─── NAVBAR ─── */
+.navbar {
+    background: var(--black) !important;
+    border-bottom: 3px solid var(--yellow);
+    padding: 0 !important;
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+    box-shadow: 0 4px 30px rgba(255, 210, 0, .15);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+.navbar-nav .nav-link {
+    font-family: var(--font-cond);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    color: var(--white) !important;
+    padding: 1.4rem 1rem !important;
+    text-transform: uppercase;
+    transition: color .2s;
+    position: relative;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    right: 50%;
+    height: 3px;
+    background: var(--yellow);
+    transition: left .25s, right .25s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--yellow) !important;
+}
+
+.navbar-nav .nav-link:hover::after {
+    left: 10%;
+    right: 10%;
+}
+
+.dropdown-menu {
+    background: var(--dark2);
+    border: 1px solid rgba(255, 210, 0, .25);
+    border-radius: 0 0 8px 8px;
+    min-width: 200px;
+    padding: 8px 0;
+    margin-top: 0 !important;
+}
+
+.dropdown-item {
+    font-family: var(--font-cond);
+    font-size: .92rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    color: #ddd !important;
+    padding: 8px 20px;
+    text-transform: uppercase;
+    transition: background .15s, color .15s;
+}
+
+.dropdown-item:hover {
+    background: var(--yellow);
+    color: var(--black) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--yellow);
+    margin-right: 12px;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23FFD200' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* =========================
+   NAVBAR RESPONSIVE
+========================= */
+
+/* TABLET */
+@media (max-width: 992px) {
+
+  .navbar-collapse {
+    background: var(--black);
+    padding: 20px;
+    border-top: 2px solid var(--yellow);
+  }
+
+  .navbar-nav {
+    align-items: flex-start !important;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 12px 0 !important;
+    width: 100%;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+
+  .navbar-nav .nav-link::after {
+    display: none;
+  }
+
+  .dropdown-menu {
+    position: static;
+    float: none;
+    width: 100%;
+    background: #111;
+    border: none;
+    padding-left: 10px;
+  }
+
+  .dropdown-item {
+    padding: 8px 0;
+  }
+
+  .nav-item.ms-lg-3 {
+    margin-left: 0 !important;
+    margin-top: 15px;
+    width: 100%;
+  }
+
+  .nav-item.ms-lg-3 .btn-hero {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .navbar-brand {
+    padding: 10px 10px;
+  }
+
+  .logo-svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .brand-mye {
+    font-size: 1.4rem;
+  }
+
+  .brand-sub {
+    font-size: .65rem;
+  }
+
+}
+
+
+/* SMALL MOBILE */
+@media (max-width: 576px) {
+
+  .logo-svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand-mye {
+    font-size: 1.2rem;
+  }
+
+  .brand-sub {
+    font-size: .55rem;
+  }
+
+}

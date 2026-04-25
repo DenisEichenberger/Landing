@@ -1,0 +1,33 @@
+/* ─── BANNER MAYORISTA ─── */
+
+.sta-banner {
+    background: var(--yellow);
+    padding: 60px 0;
+}
+
+.banner-eyebrow {
+    font-family: var(--font-cond);
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,.5);
+    margin-bottom: 10px;
+}
+
+.banner-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: var(--black);
+    line-height: 1;
+}
+
+.banner-text {
+    color: rgba(0,0,0,.65);
+    margin-bottom: 20px;
+}
+
+.banner-btn {
+    background: var(--black);
+    color: var(--yellow);
+}

@@ -1,0 +1,42 @@
+:root {
+    --yellow: #FFD200;
+    --yellow-deep: #F5B800;
+    --yellow-pale: #FFF5B7;
+    --black: #111111;
+    --dark: #1A1A1A;
+    --dark2: #222222;
+    --gray: #555555;
+    --light-gray: #F4F4F4;
+    --white: #FFFFFF;
+
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+    --font-cond: 'Barlow Condensed', sans-serif;
+
+    --radius: 14px;
+    --transition: .3s ease;
+    --shadow: 0 10px 30px rgba(0,0,0,.2);
+
+    --bp-xl: 1400px;
+    --bp-lg: 1200px;
+    --bp-md: 991px;
+    --bp-sm: 768px;
+    --bp-xs: 576px;
+}
+
+/*ORIGINAL*/
+/*
+:root {
+    --yellow: #FFD200;
+    --yellow-deep: #F5B800;
+    --yellow-pale: #FFF5B7;
+    --black: #111111;
+    --dark: #1A1A1A;
+    --dark2: #222222;
+    --gray: #555555;
+    --light-gray: #F4F4F4;
+    --white: #FFFFFF;
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+    --font-cond: 'Barlow Condensed', sans-serif;
+}*/

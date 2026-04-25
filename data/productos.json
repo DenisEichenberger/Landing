@@ -1,0 +1,72 @@
+[
+  {
+    "categoria": "Herramientas",
+    "nombre": "AMOLADORA ANGULAR SKIL 9004 JR 830W",
+    "descripcion": "Potencia: 830 Wats, Velocidad de rotación: 11000 rpm, Diámetro del disco: 115 Mm",
+    "precio": 89990,
+    "precio_old": 115000,
+    "imagen": "img/productos/herramientas/amoladora_angular_skil_9004_830w_2_posiciones-removebg-preview.png",
+    "badge": "top"
+  },
+  {
+    "categoria": "Electricidad",
+    "nombre": "Tablero Trifásico 24 bocas",
+    "descripcion": "Riel DIN, puerta transparente, IPC incluido.",
+    "precio": 45500,
+    "imagen": "img/productos/tablero.webp",
+    "badge": "new"
+  },
+  {
+    "categoria": "Pintura",
+    "nombre": "Látex Interior Premium 20L",
+    "descripcion": "Alta cobertura, lavable, rinde 10m²/L.",
+    "precio": 32800,
+    "precio_old": 38000,
+    "imagen": "img/productos/latex.webp",
+    "badge": "offer"
+  },
+      {
+    "categoria": "Herramientas",
+    "nombre": "Taladro Percutor 750W",
+    "descripcion": "Velocidad variable, reversa, mandril 13mm.",
+    "precio": 89990,
+    "precio_old": 115000,
+    "imagen": "img/productos/taladro.webp",
+    "badge": "top"
+  },
+  {
+    "categoria": "Electricidad",
+    "nombre": "Tablero Trifásico 24 bocas",
+    "descripcion": "Riel DIN, puerta transparente, IPC incluido.",
+    "precio": 45500,
+    "imagen": "img/productos/tablero.webp",
+    "badge": "new"
+  },
+  {
+    "categoria": "Pintura",
+    "nombre": "Látex Interior Premium 20L",
+    "descripcion": "Alta cobertura, lavable, rinde 10m²/L.",
+    "precio": 32800,
+    "precio_old": 38000,
+    "imagen": "img/productos/latex.webp",
+    "badge": "offer"
+  },
+    {
+    "categoria": "Herramientas",
+    "nombre": "Taladro Percutor 750W",
+    "descripcion": "Velocidad variable, reversa, mandril 13mm.",
+    "precio": 89990,
+    "precio_old": 115000,
+    "imagen": "img/productos/taladro.webp",
+    "badge": "top"
+  },
+    {
+    "categoria": "Carpinteria",
+    "nombre": "Martillo cojudo",
+    "descripcion": "Clava clavos clavitos",
+    "precio": 2800,
+    "precio_old": 4000,
+    "imagen": "img/productos/latex.webp",
+    "badge": "new"
+  }
+]

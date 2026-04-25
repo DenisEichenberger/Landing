@@ -1,0 +1,28 @@
+/* Badge */
+.product-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    font-family: var(--font-cond);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    padding: 4px 12px;
+    border-radius: 2px;
+    z-index: 2;
+}
+
+.badge-hot {
+    background: #E63946;
+    color: #fff;
+}
+
+.badge-new {
+    background: var(--yellow);
+    color: var(--black);
+}
+
+.badge-offer {
+    background: #2ecc71;
+    color: #fff;
+}

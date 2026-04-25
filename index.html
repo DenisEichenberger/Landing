@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M&E Ferretería – Corrientes, Argentina</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet"/>
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div class="d-flex gap-4">
+      <a href="tel:+543794000000"><i class="bi bi-telephone-fill me-1"></i>(379) 400-0000</a>
+      <a href="mailto:info@myeferreteria.com.ar"><i class="bi bi-envelope-fill me-1"></i>info@myeferreteria.com.ar</a>
+    </div>
+    <div class="d-flex gap-3">
+      <span><i class="bi bi-clock-fill me-1"></i>Lun–Sáb 8:00–20:00</span>
+      <a href="#ubicacion"><i class="bi bi-geo-alt-fill me-1"></i>Barrio Molina Punta 500 Viv</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+<a class="navbar-brand" href="#">
+  <img src="img/logo/Group 25.svg" class="logo-svg" alt="M&E Ferretería">
+  
+  <div class="brand-text">
+    <span class="brand-mye">M&E</span>
+    <span class="brand-sub">Ferretería</span>
+  </div>
+</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Inicio</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Productos</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#productos">Destacados</a></li>
+            <li><a class="dropdown-item" href="#categorias">Herramientas</a></li>
+            <li><a class="dropdown-item" href="#categorias">Electricidad</a></li>
+            <li><a class="dropdown-item" href="#categorias">Plomería</a></li>
+            <li><a class="dropdown-item" href="#categorias">Pintura</a></li>
+            <li><a class="dropdown-item" href="#categorias">Seguridad</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Servicios</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Asesoramiento</a></li>
+            <li><a class="dropdown-item" href="#">Corte de materiales</a></li>
+            <li><a class="dropdown-item" href="#">Alquiler de herramientas</a></li>
+            <li><a class="dropdown-item" href="#">Envíos a domicilio</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Nosotros</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Historia</a></li>
+            <li><a class="dropdown-item" href="#">Equipo</a></li>
+            <li><a class="dropdown-item" href="#">Proveedores</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#ubicacion">Ubicación</a>
+        </li>
+
+        <li class="nav-item ms-lg-3">
+          <a href="tel:+543794000000" class="btn-hero btn-nav text-decoration-none d-inline-block">
+            <i class="bi bi-telephone-fill me-1"></i>Llamar ahora
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-yellow-block"></div>
+  <canvas id="three-canvas" class="three-canvas three-canvas--hero"></canvas>
+
+  <div class="container hero-content">
+    <div class="row">
+      <div class="col-lg-6">
+        <p class="hero-eyebrow fade-left">🔧 Tu ferretería de confianza en Corrientes</p>
+        <h1 class="hero-title fade-left">Todo para<br>tu <span>obra</span><br>y hogar</h1>
+        <p class="hero-desc fade-left">Herramientas, materiales y soluciones para profesionales y particulares. <span class="highlight">Calidad garantizada, precios justos.</span> Barrio Molina Punta, Corrientes.</p>
+        <div class="fade-left">
+          <button class="btn-hero btn-hero-main">Ver productos</button>
+          <button class="btn-hero-outline btn-hero-outline-main">Contactanos</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="row text-center g-0">
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num"><span class="counter-num" data-target="2000">0</span>+</div>
+        <div class="stat-label">Productos en stock</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num"><span class="counter-num" data-target="3">0</span> años</div>
+        <div class="stat-label">De experiencia</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num"><span class="counter-num" data-target="12000">0</span>+</div>
+        <div class="stat-label">Clientes satisfechos</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num"><span class="counter-num" data-target="7">0</span> días</div>
+        <div class="stat-label">A la semana</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marquee">
+    <!-- duplicated for seamless loop -->
+    <span class="marquee-item"><span class="marquee-dot"></span> HERRAMIENTAS ELÉCTRICAS</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> PLOMERÍA Y GAS</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> PINTURAS Y REVESTIMIENTOS</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> ELECTRICIDAD</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> SEGURIDAD INDUSTRIAL</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> MATERIALES DE CONSTRUCCIÓN</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> TORNILLOS Y FIJACIONES</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> HERRAMIENTAS MANUALES</span>
+    <!-- repeat for loop -->
+    <span class="marquee-item"><span class="marquee-dot"></span> HERRAMIENTAS ELÉCTRICAS</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> PLOMERÍA Y GAS</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> PINTURAS Y REVESTIMIENTOS</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> ELECTRICIDAD</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> SEGURIDAD INDUSTRIAL</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> MATERIALES DE CONSTRUCCIÓN</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> TORNILLOS Y FIJACIONES</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> HERRAMIENTAS MANUALES</span>
+  </div>
+</div>
+
+<section class="promo-strip">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-6 fade-up">
+        <div class="promo-strip-banner">
+          <i class="bi bi-lightning-charge-fill promo-icon"></i>
+          <div class="promo-tag">OFERTA ESPECIAL</div>
+          <div class="promo-big">Hasta <span>40%</span><br>en pinturas</div>
+          <p class="promo-text">Stock limitado – solo hasta fin de mes</p>
+          <button class="btn-hero btn-promo">Ver oferta</button>
+        </div>
+      </div>
+
+      <div class="col-md-6 fade-up">
+        <div class="promo-strip-banner">
+          <i class="bi bi-tools promo-icon"></i>
+          <div class="promo-tag">ENVÍOS GRATIS</div>
+          <div class="promo-big">Compras <span>+$50k</span><br>en Corrientes</div>
+          <p class="promo-text">Llevamos tu pedido al local u obra</p>
+          <button class="btn-hero btn-promo-light">Más info</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories-section" id="categorias">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <p class="section-label">Explorá por área</p>
+      <h2 class="section-title">Nuestras <span>Categorías</span></h2>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-sm-4 col-lg-2 fade-up">
+        <div class="cat-card">
+          <i class="bi bi-tools cat-icon"></i>
+          <div class="cat-name">Herramientas</div>
+          <div class="cat-count">320+ productos</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-lg-2 fade-up">
+        <div class="cat-card">
+          <i class="bi bi-lightning-charge cat-icon"></i>
+          <div class="cat-name">Electricidad</div>
+          <div class="cat-count">180+ productos</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-lg-2 fade-up">
+        <div class="cat-card">
+          <i class="bi bi-droplet cat-icon"></i>
+          <div class="cat-name">Plomería</div>
+          <div class="cat-count">210+ productos</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-lg-2 fade-up">
+        <div class="cat-card">
+          <i class="bi bi-palette cat-icon"></i>
+          <div class="cat-name">Pintura</div>
+          <div class="cat-count">150+ productos</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-lg-2 fade-up">
+        <div class="cat-card">
+          <i class="bi bi-shield-check cat-icon"></i>
+          <div class="cat-name">Seguridad</div>
+          <div class="cat-count">90+ productos</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-lg-2 fade-up">
+        <div class="cat-card">
+          <i class="bi bi-house-gear cat-icon"></i>
+          <div class="cat-name">Construcción</div>
+          <div class="cat-count">400+ productos</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="productos">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <p class="section-label">Lo más buscado</p>
+      <h2 class="section-title">Productos <span>Destacados</span></h2>
+    </div>
+    <div class="row g-4">
+<!--productos generados mediante js-->
+
+<div class="row g-4" id="productos-landing"></div>
+
+
+
+
+
+      <!-- Card 1 -->
+<div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+  <div class="product-card">
+    <span class="product-badge badge-hot">🔥 TOP</span>
+
+    <div class="product-img-wrap">
+      <img src="img/productos/herramientas/amoladora_angular_skil_9004_830w_2_posiciones-removebg-preview.png" alt="Taladro Percutor 750W">
+    </div>
+
+    <div class="product-body">
+      <div class="product-category">Herramientas</div>
+      <div class="product-name">Taladro Percutor 750W</div>
+      <div class="product-desc">
+        Velocidad variable, reversa, mandril 13mm. Ideal para mampostería y metal.
+      </div>
+      <div class="d-flex align-items-center flex-wrap">
+        <span class="product-price">$89.990</span>
+        <span class="product-price-old">$115.000</span>
+      </div>
+      <button class="btn-add">
+        <i class="bi bi-cart-plus me-1"></i>Consultar precio
+      </button>
+    </div>
+  </div>
+</div>
+
+      <!-- Card 2 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+        <div class="product-card">
+          <span class="product-badge badge-new">✨ NUEVO</span>
+          <div class="product-img-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
+              <rect x="12" y="30" width="66" height="30" rx="6" fill="#FFD200"/>
+              <rect x="22" y="38" width="10" height="14" rx="2" fill="#333"/>
+              <rect x="36" y="38" width="10" height="14" rx="2" fill="#333"/>
+              <rect x="50" y="38" width="10" height="14" rx="2" fill="#333"/>
+              <rect x="30" y="60" width="30" height="8" rx="2" fill="#E0A800"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Electricidad</div>
+            <div class="product-name">Tablero Trifásico 24 bocas</div>
+            <div class="product-desc">Riel DIN, puerta transparente, IPC incluido. Apto para viviendas y locales.</div>
+            <div class="d-flex align-items-center flex-wrap">
+              <span class="product-price">$45.500</span>
+            </div>
+            <button class="btn-add"><i class="bi bi-cart-plus me-1"></i>Consultar precio</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+        <div class="product-card">
+          <span class="product-badge badge-offer">%  OFERTA</span>
+          <div class="product-img-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
+              <ellipse cx="45" cy="68" rx="22" ry="8" fill="#E0A800" opacity=".4"/>
+              <rect x="30" y="20" width="30" height="50" rx="6" fill="#FFD200"/>
+              <rect x="36" y="14" width="18" height="12" rx="3" fill="#E0A800"/>
+              <rect x="36" y="42" width="18" height="6" rx="2" fill="#333" opacity=".4"/>
+              <rect x="36" y="54" width="18" height="6" rx="2" fill="#333" opacity=".4"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Pintura</div>
+            <div class="product-name">Látex Interior Premium 20L</div>
+            <div class="product-desc">Alta cobertura, lavable, rinde 10m²/L. Disponible en +50 colores.</div>
+            <div class="d-flex align-items-center flex-wrap">
+              <span class="product-price">$32.800</span>
+              <span class="product-price-old">$38.000</span>
+            </div>
+            <button class="btn-add"><i class="bi bi-cart-plus me-1"></i>Consultar precio</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
+              <rect x="20" y="55" width="50" height="12" rx="3" fill="#FFD200"/>
+              <rect x="40" y="20" width="10" height="40" rx="2" fill="#E0A800"/>
+              <circle cx="45" cy="18" r="10" fill="#FFD200" stroke="#E0A800" stroke-width="2"/>
+              <line x1="45" y1="10" x2="45" y2="26" stroke="#333" stroke-width="2.5"/>
+              <line x1="37" y1="18" x2="53" y2="18" stroke="#333" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Plomería</div>
+            <div class="product-name">Grifo Monocomando Cocina</div>
+            <div class="product-desc">Acabado cromado, cerámica antical, instalación universal. Garantía 2 años.</div>
+            <div class="d-flex align-items-center flex-wrap">
+              <span class="product-price">$28.400</span>
+            </div>
+            <button class="btn-add"><i class="bi bi-cart-plus me-1"></i>Consultar precio</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+        <div class="product-card">
+          <span class="product-badge badge-hot">🔥 TOP</span>
+          <div class="product-img-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
+              <rect x="18" y="44" width="54" height="10" rx="3" fill="#FFD200"/>
+              <polygon points="25,44 45,20 65,44" fill="#E0A800"/>
+              <rect x="38" y="54" width="14" height="18" rx="2" fill="#E0A800"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Construcción</div>
+            <div class="product-name">Cemento Portland 50kg</div>
+            <div class="product-desc">Alta resistencia, fraguado rápido. Norma IRAM 50001. Entrega en obra.</div>
+            <div class="d-flex align-items-center flex-wrap">
+              <span class="product-price">$9.800</span>
+              <span class="product-price-old">$11.200</span>
+            </div>
+            <button class="btn-add"><i class="bi bi-cart-plus me-1"></i>Consultar precio</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+        <div class="product-card">
+          <span class="product-badge badge-new">✨ NUEVO</span>
+          <div class="product-img-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
+              <circle cx="45" cy="45" r="28" fill="#2a2a2a" stroke="#FFD200" stroke-width="3"/>
+              <circle cx="45" cy="45" r="18" fill="#FFD200"/>
+              <circle cx="45" cy="45" r="8" fill="#111"/>
+              <rect x="43" y="17" width="4" height="10" rx="2" fill="#FFD200"/>
+              <rect x="43" y="63" width="4" height="10" rx="2" fill="#FFD200"/>
+              <rect x="17" y="43" width="10" height="4" rx="2" fill="#FFD200"/>
+              <rect x="63" y="43" width="10" height="4" rx="2" fill="#FFD200"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Seguridad</div>
+            <div class="product-name">Cerradura Digital Bluetooth</div>
+            <div class="product-desc">App + teclado + llave de emergencia. Resistente a la intemperie IP65.</div>
+            <div class="d-flex align-items-center flex-wrap">
+              <span class="product-price">$74.000</span>
+            </div>
+            <button class="btn-add"><i class="bi bi-cart-plus me-1"></i>Consultar precio</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
+              <rect x="14" y="36" width="62" height="28" rx="5" fill="#FFD200"/>
+              <rect x="24" y="44" width="12" height="12" rx="2" fill="#333"/>
+              <rect x="54" y="44" width="12" height="12" rx="2" fill="#333"/>
+              <circle cx="45" cy="50" r="6" fill="#E0A800"/>
+              <rect x="30" y="28" width="30" height="10" rx="3" fill="#E0A800"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Herramientas</div>
+            <div class="product-name">Amoladora Angular 4½" 900W</div>
+            <div class="product-desc">Disco de corte incluido, protector de disco, empuñadura lateral. Velocidad 11.000 rpm.</div>
+            <div class="d-flex align-items-center flex-wrap">
+              <span class="product-price">$54.990</span>
+              <span class="product-price-old">$67.000</span>
+            </div>
+            <button class="btn-add"><i class="bi bi-cart-plus me-1"></i>Consultar precio</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-sm-6 col-lg-4 col-xl-3 fade-up">
+        <div class="product-card">
+          <span class="product-badge badge-offer">% OFERTA</span>
+          <div class="product-img-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
+              <path d="M20 65 L30 25 L45 35 L60 25 L70 65 Z" fill="#FFD200"/>
+              <path d="M30 65 L34 45 L45 52 L56 45 L60 65 Z" fill="#111" opacity=".25"/>
+              <circle cx="45" cy="22" r="8" fill="#E0A800"/>
+              <circle cx="45" cy="22" r="4" fill="#FFD200"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <div class="product-category">Electricidad</div>
+            <div class="product-name">Cable Unipolar 2.5mm x 100m</div>
+            <div class="product-desc">Norma IRAM, aislación XLPE, rollo 100m. Disponible en múltiples colores.</div>
+            <div class="d-flex align-items-center flex-wrap">
+              <span class="product-price">$19.500</span>
+              <span class="product-price-old">$22.000</span>
+            </div>
+            <button class="btn-add"><i class="bi bi-cart-plus me-1"></i>Consultar precio</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+    <div class="text-center mt-5 fade-up">
+      <button class="btn-hero btn-catalogo">Ver catálogo completo <i class="bi bi-arrow-right ms-1"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="whyus-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 fade-left">
+        <p class="section-label">¿Por qué elegirnos?</p>
+        <h2 class="section-title">Tu obra en <span>buenas manos</span></h2>
+        <p class="mt-3" style="color:#888;line-height:1.7;font-size:.95rem;">En M&E Ferretería llevamos más de 15 años sirviendo a las familias y profesionales de Corrientes. Nuestro equipo te asesora sin costo para que elijas bien y no gastes de más.</p>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-sm-6 fade-up">
+            <div class="why-item">
+              <i class="bi bi-award-fill why-icon"></i>
+              <div>
+                <div class="why-title">Marcas líderes</div>
+                <div class="why-text">Trabajamos con Bosch, DeWalt, Sinteplast, FV y los mejores proveedores del mercado.</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 fade-up">
+            <div class="why-item">
+              <i class="bi bi-people-fill why-icon"></i>
+              <div>
+                <div class="why-title">Asesoramiento gratis</div>
+                <div class="why-text">Nuestros vendedores especializados te guían para cada proyecto de obra o mejora del hogar.</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 fade-up">
+            <div class="why-item">
+              <i class="bi bi-truck why-icon"></i>
+              <div>
+                <div class="why-title">Envíos en Corrientes</div>
+                <div class="why-text">Entregamos en todo el Gran Corrientes. Compras superiores a $50.000 con envío bonificado.</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 fade-up">
+            <div class="why-item">
+              <i class="bi bi-credit-card why-icon"></i>
+              <div>
+                <div class="why-title">Financiación</div>
+                <div class="why-text">Cuotas sin interés con las principales tarjetas. También aceptamos transferencias y QR.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECOND PROMO BANNER -->
+<section class="sta-banner">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      
+      <div class="col-md-7 fade-left">
+        <p class="banner-eyebrow">
+          Profesionales y constructoras
+        </p>
+        <h2 class="banner-title">
+          Precios especiales para<br>compras mayoristas
+        </h2>
+      </div>
+
+      <div class="col-md-5 text-md-end fade-right">
+        <p class="banner-text">
+          Consultá nuestras listas de precios para albañiles, electricistas, plomeros y empresas constructoras.
+        </p>
+        <button class="btn-hero btn-mayorista">
+          Solicitar lista mayorista
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAP SECTION -->
+<section class="map-section" id="ubicacion">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <p class="section-label">Vení a vernos</p>
+      <h2 class="section-title">Nuestra <span>Ubicación</span></h2>
+    </div>
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-4 fade-left">
+        <div class="map-info-card">
+          <div class="map-info-title d-flex gap-2 align-items-center"><img src="img/logo/Group 25.svg" class="logo-svg">Ferretería</div>
+
+          <div class="map-detail">
+            <i class="bi bi-geo-alt-fill map-detail-icon"></i>
+            <div>
+              <div class="map-detail-label">Dirección</div>
+              <div class="map-detail-val">Barrio Molina Punta 500 Viv<br>Corrientes Capital, Argentina</div>
+            </div>
+          </div>
+
+          <div class="map-detail">
+            <i class="bi bi-clock-fill map-detail-icon"></i>
+            <div>
+              <div class="map-detail-label">Horarios</div>
+              <div class="map-detail-val">
+                Lunes a Viernes: 8:00 – 20:00<br>
+                Sábados: 8:00 – 13:00<br>
+                Domingos: Cerrado
+              </div>
+            </div>
+          </div>
+
+          <div class="map-detail">
+            <i class="bi bi-telephone-fill map-detail-icon"></i>
+            <div>
+              <div class="map-detail-label">Teléfono</div>
+              <div class="map-detail-val">(379) 400-0000</div>
+            </div>
+          </div>
+
+          <div class="map-detail">
+            <i class="bi bi-whatsapp map-detail-icon"></i>
+            <div>
+              <div class="map-detail-label">WhatsApp</div>
+              <div class="map-detail-val">+54 9 379 400-0000</div>
+            </div>
+          </div>
+
+          <div class="map-detail">
+            <i class="bi bi-envelope-fill map-detail-icon"></i>
+            <div>
+              <div class="map-detail-label">Email</div>
+              <div class="map-detail-val">info@myeferreteria.com.ar</div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5493794000000" target="_blank" class="btn-hero btn-whatsapp text-decoration-none mt-3">
+            <i class="bi bi-whatsapp me-2"></i>Escribinos por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-8 fade-right">
+        <div class="map-embed">
+          <!-- Real map centered on Barrio Molina Punta, Corrientes -->
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-58.8800%2C-27.5200%2C-58.8000%2C-27.4600&layer=mapnik&marker=-27.4900%2C-58.8400"
+            allowfullscreen
+            loading="lazy"
+            title="Ubicación M&E Ferretería – Corrientes">
+          </iframe>
+        </div>
+        <p class="mt-2" style="font-size:.8rem;color:#555;text-align:center;">
+          <i class="bi bi-info-circle me-1"></i>Barrio Molina Punta 500 Viviendas, Corrientes Capital – 
+          <a href="https://www.openstreetmap.org/?mlat=-27.49&mlon=-58.84#map=15/-27.49/-58.84" target="_blank" style="color:var(--yellow);">Ver mapa completo</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-lg-4">
+        <div class="footer-brand"><img src="img/logo/Group 25.svg" class="logo-svg"> Ferretería</div>
+        <div class="footer-tagline">Tu ferretería de confianza en Corrientes</div>
+        <p class="footer-text mt-3">
+          Más de 15 años brindando materiales, herramientas y soluciones para la construcción, el hogar y la industria en el Gran Corrientes.
+        </p>
+
+        <div class="footer-social mt-4">
+          <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Productos</div>
+        <ul class="footer-links">
+          <li><a href="#">Herramientas</a></li>
+          <li><a href="#">Electricidad</a></li>
+          <li><a href="#">Plomería</a></li>
+          <li><a href="#">Pintura</a></li>
+          <li><a href="#">Seguridad</a></li>
+          <li><a href="#">Construcción</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Servicios</div>
+        <ul class="footer-links">
+          <li><a href="#">Asesoramiento</a></li>
+          <li><a href="#">Envíos</a></li>
+          <li><a href="#">Alquiler de herramientas</a></li>
+          <li><a href="#">Presupuestos</a></li>
+          <li><a href="#">Financiación</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="footer-heading">Newsletter</div>
+        <p class="footer-text mb-3">
+          Recibí ofertas y novedades directo en tu email.
+        </p>
+
+        <div class="d-flex">
+          <input type="email" placeholder="tucorreo@gmail.com" class="form-control newsletter-input rounded-0" />
+          <button class="btn-add newsletter-btn">Suscribir</button>
+        </div>
+
+        <div class="mt-4">
+          <div class="footer-heading">Medios de pago</div>
+          <div class="d-flex flex-wrap gap-2 mt-2">
+            <span class="payment-badge">VISA</span>
+            <span class="payment-badge">MASTERCARD</span>
+            <span class="payment-badge">TRANSFERENCIA</span>
+            <span class="payment-badge">QR / MERCADOPAGO</span>
+            <span class="payment-badge">EFECTIVO</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>© 2025 <span class="highlight">M&E Ferretería</span>. Todos los derechos reservados. Corrientes, Argentina.</span>
+      <div class="d-flex gap-3">
+        <a href="#" class="footer-bottom-link">Política de privacidad</a>
+        <a href="#" class="footer-bottom-link">Términos y condiciones</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" aria-label="Volver arriba">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script type="module" src="js/main.js"></script>
+
+<script>
+  /*
+// ─── GSAP ANIMATIONS ─────────────────────────────────────────────────────────
+gsap.registerPlugin(ScrollTrigger);
+
+// Hero entrance
+gsap.timeline({ delay: .2 })
+  .from('.hero-eyebrow', { y: 30, opacity: 0, duration: .7, ease: 'power3.out' })
+  .from('.hero-title',   { y: 50, opacity: 0, duration: .8, ease: 'power3.out' }, '-=.4')
+  .from('.hero-desc',    { y: 30, opacity: 0, duration: .6, ease: 'power3.out' }, '-=.4')
+  .from('.btn-hero, .btn-hero-outline', { y: 20, opacity: 1, duration: .5, stagger: .1, ease: 'power2.out' }, '-=.3')
+  .from('.hero-yellow-block', { scaleX: 0, transformOrigin: 'right', duration: .9, ease: 'power4.out' }, '-=1.2');
+
+//navbar responsive
+document.querySelectorAll('.dropdown-toggle').forEach(function(el){
+  el.addEventListener('click', function(e){
+    if(window.innerWidth < 992){
+      e.preventDefault();
+      this.nextElementSibling.classList.toggle('show');
+    }
+  });
+});
+
+// Scroll animations — generic
+document.querySelectorAll('.fade-up').forEach(el => {
+  gsap.from(el, {
+    scrollTrigger: { 
+      trigger: el, 
+      start: 'top 88%',
+      toggleActions: "play none none reverse"
+    },
+    y: 40, opacity: 0, duration: .7, ease: 'power3.out'
+  });
+});
+
+document.querySelectorAll('.fade-left').forEach(el => {
+  gsap.from(el, {
+    scrollTrigger: { 
+      trigger: el, 
+      start: 'top 88%',
+      toggleActions: "play none none reverse"
+    },
+    x: -50, opacity: 0, duration: .7, ease: 'power3.out'
+  });
+});
+
+document.querySelectorAll('.fade-right').forEach(el => {
+  gsap.from(el, {
+    scrollTrigger: { 
+      trigger: el, 
+      start: 'top 88%',
+      toggleActions: "play none none reverse"
+    },
+    x: 50, opacity: 0, duration: .7, ease: 'power3.out'
+  });
+});
+
+// Stagger product cards
+gsap.utils.toArray('.product-card').forEach((card, i) => {
+  gsap.from(card, {
+    scrollTrigger: { 
+      trigger: card, 
+      start: 'top 92%',
+      toggleActions: "play none none reverse"
+    },
+    y: 50, opacity: 0, duration: .6,
+    delay: (i % 4) * .1,
+    ease: 'power3.out'
+  });
+});
+
+// Counter animation
+function animateCounter(el) {
+  const target = parseInt(el.getAttribute('data-target'));
+  const dur = 1800;
+  const start = performance.now();
+  function step(now) {
+    const t = Math.min((now - start) / dur, 1);
+    el.textContent = Math.floor(t * target).toLocaleString('es-AR');
+    if (t < 1) requestAnimationFrame(step);
+    else el.textContent = target.toLocaleString('es-AR');
+  }
+  requestAnimationFrame(step);
+}
+const counters = document.querySelectorAll('.counter-num');
+const obsCounter = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); obsCounter.unobserve(e.target); } });
+}, { threshold: .5 });
+counters.forEach(c => obsCounter.observe(c));
+
+// Back to top
+const backBtn = document.querySelector('.back-top');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 400) {
+    backBtn.classList.add('active');
+  } else {
+    backBtn.classList.remove('active');
+  }
+});
+
+backBtn.addEventListener('click', () => {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+});
+*/
+// ─── THREE.JS 3D SCENE ────────────────────────────────────────────────────────
+(function() {
+  const canvas = document.getElementById('three-canvas');
+  if (!canvas) return;
+
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
+  camera.position.set(0, 0, 6);
+
+  // Resize helper
+  function resize() {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  // Lights
+  const ambLight = new THREE.AmbientLight(0xffffff, .4);
+  scene.add(ambLight);
+  const dirLight = new THREE.DirectionalLight(0xFFD200, 1.8);
+  dirLight.position.set(4, 6, 6);
+  scene.add(dirLight);
+  const fillLight = new THREE.PointLight(0xffffff, .6, 20);
+  fillLight.position.set(-4, -2, 4);
+  scene.add(fillLight);
+
+  // Materials
+  const yellowMat = new THREE.MeshStandardMaterial({ color: 0xFFD200, roughness: .25, metalness: .7 });
+  const darkMat   = new THREE.MeshStandardMaterial({ color: 0x222222, roughness: .4, metalness: .6 });
+  const chromeMat = new THREE.MeshStandardMaterial({ color: 0xcccccc, roughness: .1, metalness: .9 });
+
+  // --- BUILD A SCREWDRIVER MODEL ---
+  const group = new THREE.Group();
+
+  // Handle (hexagonal prism)
+  const handleGeo = new THREE.CylinderGeometry(.45, .5, 2, 6);
+  const handle = new THREE.Mesh(handleGeo, yellowMat);
+  handle.position.y = .5;
+  group.add(handle);
+
+  // Collar
+  const collarGeo = new THREE.CylinderGeometry(.36, .46, .25, 16);
+  const collar = new THREE.Mesh(collarGeo, darkMat);
+  collar.position.y = -.35;
+  group.add(collar);
+
+  // Shaft
+  const shaftGeo = new THREE.CylinderGeometry(.1, .1, 2.2, 12);
+  const shaft = new THREE.Mesh(shaftGeo, chromeMat);
+  shaft.position.y = -1.7;
+  group.add(shaft);
+
+  // Tip flat
+  const tipGeo = new THREE.BoxGeometry(.06, .7, .22);
+  const tip = new THREE.Mesh(tipGeo, chromeMat);
+  tip.position.y = -3.1;
+  group.add(tip);
+
+  // Cap
+  const capGeo = new THREE.SphereGeometry(.5, 16, 16, 0, Math.PI * 2, 0, Math.PI * .5);
+  const cap = new THREE.Mesh(capGeo, yellowMat);
+  cap.rotation.x = Math.PI;
+  cap.position.y = 1.5;
+  group.add(cap);
+
+  // Brand ring engrave
+  const ringGeo = new THREE.TorusGeometry(.46, .04, 8, 32);
+  const ring = new THREE.Mesh(ringGeo, darkMat);
+  ring.position.y = .2;
+  ring.rotation.x = Math.PI / 2;
+  group.add(ring);
+
+  // Floating bolt nuts
+  const nutGeos = [];
+  for (let i = 0; i < 6; i++) {
+    const ang = (i / 6) * Math.PI * 2;
+    const r = 2.2 + Math.sin(i * 1.3) * .4;
+    const nutGeo = new THREE.CylinderGeometry(.18, .18, .14, 6);
+    const nut = new THREE.Mesh(nutGeo, i % 2 === 0 ? yellowMat : darkMat);
+    nut.position.set(Math.cos(ang) * r, Math.sin(ang * .7) * 1.2, Math.sin(ang) * r * .5);
+    nut.userData = { ang, r, speed: .4 + i * .12, phase: i * .9 };
+    scene.add(nut);
+    nutGeos.push(nut);
+  }
+
+  // Floating small spheres (screws)
+  const screws = [];
+  for (let i = 0; i < 10; i++) {
+    const geo = new THREE.SphereGeometry(.07 + Math.random() * .06, 8, 8);
+    const mesh = new THREE.Mesh(geo, Math.random() > .5 ? yellowMat : chromeMat);
+    mesh.position.set((Math.random() - .5) * 5, (Math.random() - .5) * 5, (Math.random() - .5) * 2 - 1);
+    mesh.userData = { speed: .3 + Math.random() * .4, phase: Math.random() * Math.PI * 2 };
+    scene.add(mesh);
+    screws.push(mesh);
+  }
+
+  group.rotation.z = .35;
+  scene.add(group);
+
+  // Mouse tilt
+  let mouseX = 0, mouseY = 0;
+  window.addEventListener('mousemove', e => {
+    mouseX = (e.clientX / window.innerWidth - .5) * 2;
+    mouseY = (e.clientY / window.innerHeight - .5) * 2;
+  });
+
+  const clock = new THREE.Clock();
+  function animate() {
+    requestAnimationFrame(animate);
+    const t = clock.getElapsedTime();
+
+    // Screwdriver spin & float
+    group.rotation.y = t * .4 + mouseX * .4;
+    group.rotation.x = Math.sin(t * .3) * .15 + mouseY * .2;
+    group.position.y = Math.sin(t * .6) * .18;
+
+    // Orbiting nuts
+    nutGeos.forEach(nut => {
+      const { ang, r, speed, phase } = nut.userData;
+      const a = ang + t * speed;
+      nut.position.x = Math.cos(a) * r;
+      nut.position.y = Math.sin(t * .5 + phase) * 1.2;
+      nut.position.z = Math.sin(a) * r * .4 - 1;
+      nut.rotation.x += .02;
+      nut.rotation.y += .03;
+    });
+
+    // Floating screws
+    screws.forEach(s => {
+      s.position.y += Math.sin(t * s.userData.speed + s.userData.phase) * .004;
+      s.rotation.x += .01;
+      s.rotation.z += .008;
+    });
+
+    renderer.render(scene, camera);
+  }
+  animate();
+})();
+</script>
+</body>
+</html>
